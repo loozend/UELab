@@ -6,7 +6,7 @@ SET ROOT_PATH=%~dp0..\
 echo %ROOT_PATH%
 
 echo.
-echo 1. Lyra Editor Build
+echo 1. UELab Editor Build
 echo 2. Gen ProjectFiles
 echo.
 
